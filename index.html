@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ocean">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="CV of Ravi Prasad Sah, BSc Data Science student seeking a research internship in aquaculture and fisheries.">
+<title>Ravi Prasad Sah | CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071a1f;--ink:#eaf6f2;--mute:#8fb2ab;--a:#5eead4;--b:#f5b971;--line:rgba(234,246,242,.14);--panel:rgba(234,246,242,.05)}
+[data-theme=aurora]{--bg:#0d0a1f;--ink:#f1edff;--mute:#aca0d4;--a:#c4b5fd;--b:#7dd3fc;--line:rgba(241,237,255,.14);--panel:rgba(241,237,255,.05)}
+[data-theme=dawn]{--bg:#1d1110;--ink:#fff3ec;--mute:#cfa597;--a:#fb923c;--b:#fde68a;--line:rgba(255,243,236,.14);--panel:rgba(255,243,236,.05)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;overflow-x:hidden;transition:background .6s,color .6s;-webkit-font-smoothing:antialiased}
+#bg{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+h1{font-size:clamp(3.2rem,10vw,7rem);letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.5vw,2.8rem);margin-bottom:34px}
+h3{font-size:1.25rem;margin-bottom:6px}
+p{color:var(--mute);max-width:64ch}
+strong{color:var(--ink);font-weight:600}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;width:100%}
+.hero{min-height:100vh;display:flex;align-items:center;padding:100px 6vw}
+.hero .intro{margin-top:18px;font-size:1.2rem;color:var(--ink)}
+#rotor{color:var(--a);display:inline-block;transition:opacity .35s,transform .35s}
+#rotor.out{opacity:0;transform:translateY(-8px)}
+.contact{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:28px;font-size:.98rem}
+.contact a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px;transition:border-color .3s,color .3s}
+.contact a:hover{border-color:var(--a);color:var(--a)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{font:inherit;font-weight:500;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:border-color .3s,color .3s,filter .3s}
+.btn:hover,.btn:focus-visible{border-color:var(--a);color:var(--a)}
+.btn.solid{background:var(--a);border-color:var(--a);color:var(--bg)}
+.btn.solid:hover{color:var(--bg);filter:brightness(1.08)}
+.btn[hidden]{display:none}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+section{padding:90px 6vw}
+.wave{display:block;width:100%;height:48px;color:var(--panel)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.comp{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.comp>div{border-top:1px solid var(--line);padding:22px 0 30px}
+.skill{margin-bottom:22px}
+.skill .top{display:flex;justify-content:space-between;margin-bottom:8px}
+.skill .top span:last-child{color:var(--mute)}
+.track{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.track i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--b));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.note{font-size:.85rem;margin-top:14px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tags span{padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:.92rem}
+.timeline{position:relative;padding-left:28px;border-left:1px solid var(--line)}
+.step{position:relative;padding-bottom:38px}
+.step::before{content:"";position:absolute;left:-33px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--a);box-shadow:0 0 0 5px var(--bg)}
+.yr{color:var(--b);font-weight:500;font-size:.92rem}
+.step h3{margin-top:4px}
+.filters{display:flex;flex-wrap:wrap;gap:22px;margin-bottom:30px}
+.filters button{font:inherit;background:none;border:0;color:var(--mute);cursor:pointer;padding:4px 0;border-bottom:2px solid transparent;transition:color .3s,border-color .3s}
+.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--a)}
+.filters button:hover{color:var(--ink)}
+.proj{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:26px 0;border-top:1px solid var(--line)}
+.proj[hidden]{display:none}
+.proj .cat{color:var(--b);font-size:.9rem;padding-top:4px}
+.dock{position:fixed;right:18px;bottom:18px;z-index:5;display:flex;gap:10px;padding:10px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.sw{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);background:var(--c);cursor:pointer;transition:transform .25s}
+.sw:hover{transform:scale(1.15)}
+.sw[aria-pressed=true]{border-color:var(--ink)}
+footer{padding:80px 6vw 130px}
+footer .big{font-family:Fraunces,Georgia,serif;font-size:clamp(1.6rem,4vw,2.6rem);color:var(--ink);text-decoration:none}
+.decl{margin-top:40px;font-size:.9rem;border-top:1px solid var(--line);padding-top:22px}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.1s}.d2{animation-delay:.22s}.d3{animation-delay:.34s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@media (max-width:760px){.two,.comp{grid-template-columns:1fr}.proj{grid-template-columns:1fr;gap:8px}section{padding:70px 5vw}.hero{padding:90px 5vw}}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{
+ *{color:#000!important;background:none!important;border-color:#bbb!important}
+ #bg,.dock,.actions,.filters,.wave,#motionBtn{display:none!important}
+ .rise{animation:none!important}
+ .track{display:none}
+ .proj[hidden]{display:grid!important}
+ section,.hero,footer{padding:18px 0!important;min-height:0!important}
+ body{background:#fff}
+}
+</style>
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<main>
+<header class="hero">
+  <div class="wrap">
+    <h1 class="rise">Ravi Prasad<br>Sah</h1>
+    <p class="intro rise d1">BSc Data Science student, seeking a research internship in <span id="rotor">aquaculture</span>.</p>
+    <div class="contact rise d2">
+      <a href="mailto:raviprasadsah701@gmail.com">raviprasadsah701@gmail.com</a>
+      <a href="tel:9763686592">9763686592</a>
+      <span>Near Koteshwor, Kathmandu</span>
+    </div>
+    <div class="actions rise d3">
+      <a class="btn solid" href="#about">Read the CV</a>
+      <button class="btn" id="printBtn" type="button">Save as PDF</button>
+      <button class="btn" id="motionBtn" type="button" hidden>Enable motion sensor</button>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>A disciplined, detail-oriented BSc Data Science student with strong numerical accuracy and practical Excel and data analysis skills. I am seeking a <strong>research internship</strong> in aquaculture, fisheries management, and aquatic ecology, where I can apply my data skills and learn from experienced researchers.</p>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C240 60 480 0 720 30S1200 60 1440 30V60H0Z" fill="currentColor"/></svg>
+
+<section id="strengths">
+  <div class="wrap">
+    <h2>Core competencies</h2>
+    <div class="comp">
+      <div><h3>Numerical accuracy</h3><p>Accurate and careful with figures and records.</p></div>
+      <div><h3>Data analysis</h3><p>Advanced Excel skills for organizing and analyzing data.</p></div>
+      <div><h3>Communication</h3><p>Polite and professional in Nepali and English.</p></div>
+      <div><h3>Reliability</h3><p>Punctual, honest, dependable, and a quick learner.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills and languages</h2>
+    <div class="two">
+      <div>
+        <div class="skill"><div class="top"><span>Microsoft Excel</span><span>Advanced</span></div><div class="track"><i data-w="90"></i></div></div>
+        <div class="skill"><div class="top"><span>Python</span><span>Basic</span></div><div class="track"><i data-w="40"></i></div></div>
+        <div class="skill"><div class="top"><span>Java</span><span>Basic</span></div><div class="track"><i data-w="40"></i></div></div>
+      </div>
+      <div>
+        <div class="skill"><div class="top"><span>Nepali</span><span>Native</span></div><div class="track"><i data-w="100"></i></div></div>
+        <div class="skill"><div class="top"><span>English</span><span>Fluent</span></div><div class="track"><i data-w="85"></i></div></div>
+        <div class="tags"><span>MS Word</span><span>Data management</span></div>
+      </div>
+    </div>
+    <p class="note">Bar lengths are visual estimates based on the wording in the CV, not a formal assessment.</p>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="step"><span class="yr">2025 to present</span><h3>BSc Data Science</h3><p>The British College (Keele University)</p></div>
+      <div class="step"><span class="yr">2023 to 2025</span><h3>+2 Science, Computer Science</h3><p>Golden Gate Secondary School</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects and activities</h2>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="data">Data</button>
+      <button type="button" aria-pressed="false" data-f="community">Community</button>
+      <button type="button" aria-pressed="false" data-f="env">Environment</button>
+    </div>
+    <article class="proj" data-cat="data"><span class="cat">Data</span><div><h3>Data analysis project</h3><p>Built a student result analysis tool with a strong focus on accuracy and attention to detail.</p></div></article>
+    <article class="proj" data-cat="community"><span class="cat">Community</span><div><h3>Community awareness</h3><p>Voluntarily led digital literacy campaigns, improving my ability to help people from different backgrounds.</p></div></article>
+    <article class="proj" data-cat="env"><span class="cat">Environment</span><div><h3>Environmental initiatives</h3><p>Active member in student-led sustainability programs, showing teamwork, work ethic, and an interest in protecting natural resources.</p></div></article>
+  </div>
+</section>
+
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30C240 0 480 60 720 30S1200 0 1440 30V60H0Z" fill="currentColor"/></svg>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <a class="big" href="mailto:raviprasadsah701@gmail.com">raviprasadsah701@gmail.com</a>
+    <p class="decl">Declaration: I hereby declare that the details provided above are true to the best of my knowledge. I am ready to provide original documents for verification upon request.</p>
+  </div>
+</footer>
+</main>
+
+<nav class="dock" aria-label="Color theme">
+  <button class="sw" type="button" data-set="ocean" aria-pressed="true" aria-label="Ocean theme" style="--c:#5eead4"></button>
+  <button class="sw" type="button" data-set="aurora" aria-pressed="false" aria-label="Aurora theme" style="--c:#c4b5fd"></button>
+  <button class="sw" type="button" data-set="dawn" aria-pressed="false" aria-label="Dawn theme" style="--c:#fb923c"></button>
+</nav>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Themes, remembered on this device */
+  const swatches = [...document.querySelectorAll('.sw')];
+  const setTheme = t => {
+    root.dataset.theme = t;
+    swatches.forEach(b => b.setAttribute('aria-pressed', b.dataset.set === t));
+  };
+  try { const s = localStorage.getItem('cv-theme'); if (s) setTheme(s); } catch (e) {}
+  swatches.forEach(b => b.addEventListener('click', () => {
+    setTheme(b.dataset.set);
+    try { localStorage.setItem('cv-theme', b.dataset.set); } catch (e) {}
+  }));
+
+  /* Motion canvas: sized to device pixels, animated with requestAnimationFrame */
+  const cv = document.getElementById('bg'), ctx = cv.getContext('2d');
+  const palettes = {
+    ocean: ['#5eead4', '#7dd3fc', '#f5b971'],
+    aurora: ['#c4b5fd', '#7dd3fc', '#f0abfc'],
+    dawn: ['#fb923c', '#fde68a', '#f472b6']
+  };
+  const goal = { x: 0, y: 0 }, cur = { x: 0, y: 0 };
+  let W, H, DPR, pts = [];
+
+  const make = fresh => {
+    const z = .3 + Math.random() * .7;
+    return {
+      x: Math.random() * W, y: fresh ? Math.random() * H : H + 30,
+      r: (1.2 + Math.random() * 3.2) * z, z,
+      v: (.2 + Math.random() * .5) * z, ph: Math.random() * 6.283,
+      c: Math.floor(Math.random() * 3)
+    };
+  };
+
+  function resize() {
+    DPR = Math.min(window.devicePixelRatio || 1, 2);
+    W = innerWidth; H = innerHeight;
+    cv.width = Math.round(W * DPR); cv.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    pts = Array.from({ length: Math.min(150, Math.floor(W * H / 9000)) }, () => make(true));
+    if (reduce) draw(0, 0);
+  }
+
+  function draw(t, dt) {
+    const p = palettes[root.dataset.theme] || palettes.ocean;
+    ctx.clearRect(0, 0, W, H);
+    for (const b of pts) {
+      if (!reduce) {
+        b.y -= b.v * dt * .03;
+        b.x += Math.sin(t * .001 + b.ph) * .12 * b.z;
+        if (b.y < -12) Object.assign(b, make(false));
+      }
+      ctx.globalAlpha = .12 + .5 * b.z;
+      ctx.fillStyle = p[b.c];
+      ctx.beginPath();
+      ctx.arc(b.x + cur.x * b.z * 40, b.y + cur.y * b.z * 40, b.r, 0, 6.2832);
+      ctx.fill();
+    }
+    for (let i = 0; i < 3; i++) {
+      ctx.beginPath();
+      for (let x = 0; x <= W + 8; x += 8) {
+        const y = H - 70 - i * 34 + Math.sin(x * .006 + t * .0008 * (i + 1) + i) * 18 + cur.x * (8 + i * 6);
+        x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
+      }
+      ctx.lineTo(W + 8, H); ctx.lineTo(0, H); ctx.closePath();
+      ctx.globalAlpha = .05 + i * .03;
+      ctx.fillStyle = p[i];
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  let last = performance.now();
+  function loop(now) {
+    const dt = Math.min(50, now - last); last = now;
+    const k = 1 - Math.pow(.0015, dt / 1000); // frame-rate independent easing
+    cur.x += (goal.x - cur.x) * k; cur.y += (goal.y - cur.y) * k;
+    draw(now, dt);
+    requestAnimationFrame(loop);
+  }
+
+  resize();
+  addEventListener('resize', () => {
+    if (innerWidth !== W || Math.abs(innerHeight - H) > 120) resize();
+  });
+
+  if (!reduce) {
+    requestAnimationFrame(loop);
+
+    addEventListener('pointermove', e => {
+      if (e.pointerType !== 'touch') { goal.x = e.clientX / W * 2 - 1; goal.y = e.clientY / H * 2 - 1; }
+    });
+
+    /* Phone motion sensor (HTTPS, which GitHub Pages provides) */
+    const mb = document.getElementById('motionBtn');
+    const onOrient = e => {
+      goal.x = Math.max(-1, Math.min(1, (e.gamma || 0) / 30));
+      goal.y = Math.max(-1, Math.min(1, ((e.beta ?? 45) - 45) / 30));
+    };
+    if (typeof DeviceOrientationEvent !== 'undefined') {
+      if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+        mb.hidden = false; // iOS needs a tap to grant access
+        mb.onclick = async () => {
+          try {
+            if (await DeviceOrientationEvent.requestPermission() === 'granted') {
+              addEventListener('deviceorientation', onOrient);
+              mb.hidden = true;
+            } else mb.textContent = 'Motion access denied';
+          } catch (err) { mb.textContent = 'Motion not available'; }
+        };
+      } else if (matchMedia('(pointer:coarse)').matches) {
+        addEventListener('deviceorientation', onOrient);
+      }
+    }
+  }
+
+  /* Rotating focus word in the intro */
+  const rot = document.getElementById('rotor');
+  const words = ['aquaculture', 'fisheries management', 'aquatic ecology'];
+  let wi = 0;
+  if (!reduce) setInterval(() => {
+    rot.classList.add('out');
+    setTimeout(() => { wi = (wi + 1) % words.length; rot.textContent = words[wi]; rot.classList.remove('out'); }, 360);
+  }, 2800);
+
+  /* Skill bars fill once when scrolled into view */
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('[data-w]').forEach(i => i.style.width = i.dataset.w + '%');
+      io.unobserve(e.target);
+    }
+  }), { threshold: .3 });
+  document.querySelectorAll('.two').forEach(el => io.observe(el));
+
+  /* Project filter */
+  const filterBtns = [...document.querySelectorAll('.filters button')];
+  filterBtns.forEach(b => b.addEventListener('click', () => {
+    filterBtns.forEach(x => x.setAttribute('aria-pressed', x === b));
+    const f = b.dataset.f;
+    document.querySelectorAll('.proj').forEach(p => { p.hidden = f !== 'all' && p.dataset.cat !== f; });
+  }));
+
+  document.getElementById('printBtn').onclick = () => window.print();
+})();
+</script>
+</body>
+</html>
